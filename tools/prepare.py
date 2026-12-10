@@ -10,8 +10,8 @@ import segno
 
 URL = 'https://guywhoknowstheguy.github.io/commonwealth/'
 ROOT = Path(__file__).resolve().parents[1]
-PREFIX = 'output/issue-01-prealpha-24-page/'
-APPROVED = ['cover/commonwealth-cover.png'] + [f'pages/page-{i:02}.png' for i in range(1, 25)]
+PREFIX = 'output/issue-01-prealpha-21-page-revision-01/'
+APPROVED = ['cover/commonwealth-cover.png'] + [f'pages/page-{i:02}.png' for i in range(1, 22)]
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)

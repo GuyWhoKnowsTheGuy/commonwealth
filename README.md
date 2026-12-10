@@ -5,9 +5,14 @@ Reader: https://guywhoknowstheguy.github.io/commonwealth/
 Issue #1 — Early Preview. © 2026 Jerome Bell. All rights reserved.
 An early preview of a work in progress. Please do not redistribute without permission.
 
+Current edition: Revision 01, 22 total pages (one cover and 21 story pages).
+Artwork URLs include content-hash query strings so revised pages do not reuse
+stale browser caches. The earlier published edition remains in Git history;
+its extra pages are removed from the current deployment.
+
 ## Separation and rights
 
-This public repository distributes only the approved pilot cover and 24 story
+This public repository distributes only the approved pilot cover and 21 story
 pages, plus website-specific files. The private `comic` repository is the
 authoritative creative archive; its original artwork and Git history stay there.
 Do not fork, mirror, copy its history, copy directories wholesale, or set up
@@ -29,9 +34,9 @@ The comic is NOT open source or Creative Commons licensed. See COPYRIGHT.txt.
 
 ## Explicit approved source files
 
-Under `output/issue-01-prealpha-24-page/` in the private creative repository:
+Under `output/issue-01-prealpha-21-page-revision-01/` in the private creative repository:
 `cover/commonwealth-cover.png` and precisely `pages/page-01.png` through
-`pages/page-24.png`. The executable allowlist is `APPROVED` in tools/prepare.py.
+`pages/page-21.png`. The executable allowlist is `APPROVED` in tools/prepare.py.
 Nothing else is read or transferred. Source PNGs are read only; GitHub downloads
 are processed in memory, not written into this repository. Metadata, embedded
 prompts, and other source-file ancillary data are not copied into WebP output.
