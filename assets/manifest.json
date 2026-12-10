@@ -1,0 +1,252 @@
+[
+  {
+    "source": "output/issue-01-prealpha-24-page/cover/commonwealth-cover.png",
+    "asset": "assets/issue-01/cover.webp",
+    "width": 702,
+    "height": 768,
+    "source_bytes": 989217,
+    "webp_bytes": 710308,
+    "psnr_db": 100,
+    "sha256": "2daaff2922722cb7ea3c4900b24dc7789ea973606f00628b045459156bf0b095"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-01.png",
+    "asset": "assets/issue-01/page-01.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2254809,
+    "webp_bytes": 1011458,
+    "psnr_db": 48.18,
+    "sha256": "10a8e2660acb5ea540a9e6d2f46360b4e291f7a6b7807875f457a3a5878cc30a"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-02.png",
+    "asset": "assets/issue-01/page-02.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 1971143,
+    "webp_bytes": 882804,
+    "psnr_db": 48.69,
+    "sha256": "34cc062db20f2d9d83a889d86e88e87b9ed7d6af047e4be81e3e6f7c38a01f8a"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-03.png",
+    "asset": "assets/issue-01/page-03.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 1665264,
+    "webp_bytes": 813144,
+    "psnr_db": 49.44,
+    "sha256": "c2b29b76b2a21d58ed809c81637738c7911b87151b382a2614d96a6b86511c32"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-04.png",
+    "asset": "assets/issue-01/page-04.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 1976949,
+    "webp_bytes": 911290,
+    "psnr_db": 48.66,
+    "sha256": "b4329e19d1b7358f6b552fe90436a16aba427a4c52e404b8deb524733c6b5a77"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-05.png",
+    "asset": "assets/issue-01/page-05.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 1890565,
+    "webp_bytes": 916786,
+    "psnr_db": 48.88,
+    "sha256": "fbdeb0d2475063913317f57e86c67f2a007b66126d8ccc9b892dbf13bd12f12f"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-06.png",
+    "asset": "assets/issue-01/page-06.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2402774,
+    "webp_bytes": 1138182,
+    "psnr_db": 47.83,
+    "sha256": "4913ab6607df2f420a2160653e442c9b0df332b115dfd1603e6ccae80bc65258"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-07.png",
+    "asset": "assets/issue-01/page-07.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2582108,
+    "webp_bytes": 1225860,
+    "psnr_db": 47.64,
+    "sha256": "425664e0d6fbe5f2f1688cfd6594537a31183b3581042817ae865ec7d3f10df9"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-08.png",
+    "asset": "assets/issue-01/page-08.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2410630,
+    "webp_bytes": 1099950,
+    "psnr_db": 47.68,
+    "sha256": "a93daf44506f94a4d50feeff1ad5a102700d7e7afeb5f4182c2e8069380ae56d"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-09.png",
+    "asset": "assets/issue-01/page-09.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 3481664,
+    "webp_bytes": 1767116,
+    "psnr_db": 46.31,
+    "sha256": "2551658a8649d0856606a6f2fa7dce1d6fee98b8407519c8786e42ef18062ce6"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-10.png",
+    "asset": "assets/issue-01/page-10.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2397688,
+    "webp_bytes": 1159742,
+    "psnr_db": 47.77,
+    "sha256": "c6c404c7446ec3936eac7ba5ca294e16b0e85b4974c9d5d7c0481cc83a6f27c4"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-11.png",
+    "asset": "assets/issue-01/page-11.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2507845,
+    "webp_bytes": 1200554,
+    "psnr_db": 47.59,
+    "sha256": "aa579534bb9c24e4907b8023884c7908701598a224c3e7273350925452808013"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-12.png",
+    "asset": "assets/issue-01/page-12.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2844883,
+    "webp_bytes": 1487790,
+    "psnr_db": 47.11,
+    "sha256": "915d4e4a39881c04e5da76ec9fbedc80aa2381e4639c4260eadeadf25db963b9"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-13.png",
+    "asset": "assets/issue-01/page-13.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2423818,
+    "webp_bytes": 1235172,
+    "psnr_db": 47.73,
+    "sha256": "5df9893684634ec9447ba8ec247b488376860084960df613f56732c4f76e90bc"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-14.png",
+    "asset": "assets/issue-01/page-14.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2083806,
+    "webp_bytes": 1067392,
+    "psnr_db": 48.33,
+    "sha256": "92d3d3b89c80ffcf47c7560d9ae24325b29fad4be5444a503c266137363afb5b"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-15.png",
+    "asset": "assets/issue-01/page-15.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2557576,
+    "webp_bytes": 1331024,
+    "psnr_db": 47.56,
+    "sha256": "861094f6df263adb759c690a8b76a3199861826ebdaf73a3b855b225fefd1661"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-16.png",
+    "asset": "assets/issue-01/page-16.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2109653,
+    "webp_bytes": 1055266,
+    "psnr_db": 48.38,
+    "sha256": "5361d3027246ac1f4e11ea5d1fb3a271b58e150fc60b327db08eda1a3481181c"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-17.png",
+    "asset": "assets/issue-01/page-17.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2176221,
+    "webp_bytes": 1108894,
+    "psnr_db": 48.17,
+    "sha256": "3266f9cace8aaed141f13c85183e8c24a09e50b51ba0db234cab51da6aa0bbcb"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-18.png",
+    "asset": "assets/issue-01/page-18.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2255388,
+    "webp_bytes": 1148964,
+    "psnr_db": 47.89,
+    "sha256": "ffbaabd4611d0ccc56d3c0b2c8786bd6eec96157099e4fe8edbfc3e3527fa17f"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-19.png",
+    "asset": "assets/issue-01/page-19.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2671350,
+    "webp_bytes": 1129660,
+    "psnr_db": 47.48,
+    "sha256": "be6ffc9525b9d94d2d63de252446105e7690ba148b8d8f61a7be02d9e3e96487"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-20.png",
+    "asset": "assets/issue-01/page-20.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2747101,
+    "webp_bytes": 1156240,
+    "psnr_db": 47.41,
+    "sha256": "27d0235312a810651e2295caacca92dcae4da6d3536d9cc545f5fda2d24cbe2a"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-21.png",
+    "asset": "assets/issue-01/page-21.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2987774,
+    "webp_bytes": 1268488,
+    "psnr_db": 47.16,
+    "sha256": "6405d0752ef102659d19180b56925fd6efed338f9e2ffaa0bfd3be8732a7d331"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-22.png",
+    "asset": "assets/issue-01/page-22.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2807026,
+    "webp_bytes": 1159204,
+    "psnr_db": 47.42,
+    "sha256": "c7a7c95d5cbf1c5b44ea6f552104ff0a03e568d8280048a70c2b8e6d4983b724"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-23.png",
+    "asset": "assets/issue-01/page-23.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 3248617,
+    "webp_bytes": 1498432,
+    "psnr_db": 46.63,
+    "sha256": "c74052d9f9b9d887a4cfd80caac6499925dd094179193fab018cc1b7a5de3288"
+  },
+  {
+    "source": "output/issue-01-prealpha-24-page/pages/page-24.png",
+    "asset": "assets/issue-01/page-24.webp",
+    "width": 1980,
+    "height": 3060,
+    "source_bytes": 2654313,
+    "webp_bytes": 1419322,
+    "psnr_db": 46.96,
+    "sha256": "8f8a76105c8ed4e37821227d407ca5437a4eeb2ad9d0c09fe7cf873e43636027"
+  }
+]
