@@ -5,14 +5,14 @@ Reader: https://guywhoknowstheguy.github.io/commonwealth/
 Issue #1 — Early Preview. © 2026 Jerome Bell. All rights reserved.
 An early preview of a work in progress. Please do not redistribute without permission.
 
-Current edition: Revision 01, 22 total pages (one cover and 21 story pages).
+Current edition: Revision 03, 23 total pages (one cover and 22 story pages).
 Artwork URLs include content-hash query strings so revised pages do not reuse
 stale browser caches. The earlier published edition remains in Git history;
 its extra pages are removed from the current deployment.
 
 ## Separation and rights
 
-This public repository distributes only the approved pilot cover and 21 story
+This public repository distributes only the approved pilot cover and 22 story
 pages, plus website-specific files. The private `comic` repository is the
 authoritative creative archive; its original artwork and Git history stay there.
 Do not fork, mirror, copy its history, copy directories wholesale, or set up
@@ -34,12 +34,15 @@ The comic is NOT open source or Creative Commons licensed. See COPYRIGHT.txt.
 
 ## Explicit approved source files
 
-Under `output/issue-01-prealpha-21-page-revision-01/` in the private creative repository:
+The approved local Revision 03 final artwork directory contains
 `cover/commonwealth-cover.png` and precisely `pages/page-01.png` through
-`pages/page-21.png`. The executable allowlist is `APPROVED` in tools/prepare.py.
-Nothing else is read or transferred. Source PNGs are read only; GitHub downloads
-are processed in memory, not written into this repository. Metadata, embedded
-prompts, and other source-file ancillary data are not copied into WebP output.
+`pages/page-22.png`. These PNGs were verified pixel-for-pixel against the images
+embedded in `COMMONWEALTH-ISSUE-01-23-PAGES-REV03.pdf` before web encoding.
+The PDF SHA256 is `59df97754b14859aa8feed201fe73882d4acbfe9cda78c03cf94633679e19c16`.
+The executable allowlist is `APPROVED` in tools/prepare.py. Only these finished
+images are read. The PDF, source PNGs, scripts and production evidence remain
+outside this public repository. Ancillary image metadata is not copied.
+The manifest records source PNG hashes and optimized WebP hashes.
 
 ## Repeatable manual update
 
@@ -48,10 +51,9 @@ this publishing repository (for example via uv). There are no browser/runtime
 dependencies and no build service.
 
 1. Review the exact replacement artwork and confirm it is approved for publication.
-2. Run `python tools/prepare.py --source-dir PATH_TO_PRIVATE_REPO` to read only
-   the allowlist. Alternatively use authenticated gh CLI and
-   `python tools/prepare.py --github-ref FULL_40_CHARACTER_COMMIT_SHA`.
-   Do not use a mutable branch name as the source ref.
+2. Run `python tools/prepare.py --source-dir PATH_TO_APPROVED_FINAL_ARTWORK`
+   to read only the allowlisted cover and pages. Verify the selected edition
+   against its approved PDF before encoding; do not substitute another edition.
 3. Run `python tools/render.py`.
 4. Compare the generated artwork with the source, including lettering at phone
    zoom. Inspect the manifest, every changed file, and `git diff --stat`.

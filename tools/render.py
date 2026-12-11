@@ -5,15 +5,15 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
 rows = json.loads((root / 'assets/manifest.json').read_text(encoding='utf-8'))
-assert len(rows) == 22
-assert [r['asset'] for r in rows] == ['assets/issue-01/cover.webp'] + [f'assets/issue-01/page-{i:02}.webp' for i in range(1, 22)]
+assert len(rows) == 23
+assert [r['asset'] for r in rows] == ['assets/issue-01/cover.webp'] + [f'assets/issue-01/page-{i:02}.webp' for i in range(1, 23)]
 images = []
 for i, row in enumerate(rows):
-    label = 'Commonwealth — Issue 1 cover' if i == 0 else f'Commonwealth — story page {i} of 21'
+    label = 'Commonwealth — Issue 1 cover' if i == 0 else f'Commonwealth — story page {i} of 22'
     loading = 'fetchpriority="high"' if i == 0 else 'loading="lazy"'
     images.append(f'''    <figure id="{'cover' if i == 0 else f'page-{i:02}'}" class="{'cover' if i == 0 else 'page'}">
       <img src="{html.escape(row['asset'])}?v={row['sha256'][:12]}" alt="{label}" width="{row['width']}" height="{row['height']}" {loading} decoding="async">
-      <figcaption>{'Cover' if i == 0 else f'{i} / 21'}</figcaption>
+      <figcaption>{'Cover' if i == 0 else f'{i} / 22'}</figcaption>
     </figure>''')
 text = '''<!doctype html>
 <html lang="en">
@@ -47,4 +47,4 @@ text = '''<!doctype html>
 </html>
 '''
 (root / 'index.html').write_text(text, encoding='utf-8')
-print('Rendered cover and 21 story pages.')
+print('Rendered cover and 22 story pages.')
