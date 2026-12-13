@@ -1,14 +1,14 @@
 [
   {
-    "source": "cover/commonwealth-cover.png",
-    "source_sha256": "449ab14bb7d8fb43929969dcecf3d3ac98ec35a610ef7edbd4df5455706419f6",
+    "source": "commonwealth-cover-v2.png",
+    "source_sha256": "0a43b71bc1d23597f2f48d0ea29370cb112fcd149e1c6c6640600ef18aa8633e",
     "asset": "assets/issue-01/cover.webp",
-    "width": 702,
-    "height": 768,
-    "source_bytes": 989217,
-    "webp_bytes": 710308,
+    "width": 936,
+    "height": 1024,
+    "source_bytes": 1554596,
+    "webp_bytes": 1115824,
     "psnr_db": 100,
-    "sha256": "2daaff2922722cb7ea3c4900b24dc7789ea973606f00628b045459156bf0b095"
+    "sha256": "356f07981ab5a3bf87668a3cb6f11afb4b368ca773e6c4ff8b9ebb4d98b175df"
   },
   {
     "source": "pages/page-01.png",

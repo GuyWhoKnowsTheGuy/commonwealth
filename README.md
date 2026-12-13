@@ -5,7 +5,8 @@ Reader: https://guywhoknowstheguy.github.io/commonwealth/
 Issue #1 — Early Preview. © 2026 Jerome Bell. All rights reserved.
 An early preview of a work in progress. Please do not redistribute without permission.
 
-Current edition: Revision 03, 23 total pages (one cover and 22 story pages).
+Current edition: Revision 03 story pages with the approved v2 cover, 23 total
+pages (one cover and 22 story pages).
 Artwork URLs include content-hash query strings so revised pages do not reuse
 stale browser caches. The earlier published edition remains in Git history;
 its extra pages are removed from the current deployment.
@@ -43,6 +44,15 @@ The executable allowlist is `APPROVED` in tools/prepare.py. Only these finished
 images are read. The PDF, source PNGs, scripts and production evidence remain
 outside this public repository. Ancillary image metadata is not copied.
 The manifest records source PNG hashes and optimized WebP hashes.
+
+The current cover supersedes the PDF cover: `commonwealth-cover-v2.png`,
+explicitly approved separately by Jerome Bell, is encoded as lossless WebP at
+its original 936×1024 dimensions. Its source SHA256 is
+`0a43b71bc1d23597f2f48d0ea29370cb112fcd149e1c6c6640600ef18aa8633e`.
+The 22 Revision 03 story assets are unchanged. The full-edition preparation
+command below would restore the older cover unless the approved replacement
+is supplied at its allowlisted cover path; retain the v2 source provenance
+in the manifest when preparing this mixed edition.
 
 ## Repeatable manual update
 
