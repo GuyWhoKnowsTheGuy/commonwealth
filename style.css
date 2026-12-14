@@ -18,3 +18,13 @@ footer > a { display: inline-block; padding: 12px; margin-bottom: 12px; }
 .notice { max-width: 510px; margin: 0 auto; color: #bcb8b1; }
 .back { position: fixed; right: 12px; bottom: 12px; border: 1px solid #68635b; border-radius: 5px; padding: 10px 13px; background: #222; font-size: .8rem; text-decoration: none; }
 @media (max-width: 600px) { header { padding-top: 25px; } figure { margin-bottom: 20px; } .back span { display: none; } .back { bottom: 10px; right: 8px; } }
+.connect {max-width:620px;margin:52px auto 16px;padding:32px 24px;text-align:center;border-top:1px solid #45413b;line-height:1.6;}
+.connect h2{font-size:1.45rem;letter-spacing:.02em;margin:0 0 8px;}
+.connect p{color:#bcb8b1;margin:8px 0 20px;font-size:.95rem;}
+.signup{display:flex;gap:8px;max-width:480px;margin:0 auto;}
+.signup input{min-width:0;flex:1;background:#202020;color:#eeeae3;border:1px solid #68635b;border-radius:4px;padding:12px;font:inherit;}
+.connect button{cursor:pointer;background:#eeeae3;color:#141414;border:1px solid #eeeae3;border-radius:4px;padding:12px 17px;font:inherit;font-weight:600;}
+.connect button:hover{background:white;}
+.connect .small{font-size:.78rem;margin:10px 0 24px;color:#aaa49c;}
+.connect .discord{font-size:.88rem;margin-top:36px;}
+@media(max-width:480px){.signup{flex-direction:column;}.connect{margin:32px 16px 8px;padding:28px 8px;}}

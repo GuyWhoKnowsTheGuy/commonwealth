@@ -92,6 +92,17 @@ GitHub Pages serves main, root (/), over HTTPS. Pushes to main automatically
 update the site. No custom Actions workflow, framework, database, external fonts,
 analytics, or paid hosting is required. Relative paths work under /commonwealth/.
 
+## Stay connected
+
+The reader footer offers an email-only Mailchimp signup and the approved Discord
+invite. The form posts directly to Mailchimp in a new tab without JavaScript;
+retain its audience identifiers, tag, anti-bot field, and referral branding.
+The branding image is loaded from Intuit's CDN. Discord opens in a new tab.
+Edit the footer in `tools/render.py`, not only the generated HTML; run
+`python tools/render.py` and `python tools/test_reader.py` before publishing.
+Tests do not submit emails. Subscriber confirmation and unsubscribe delivery
+require a separately authorized real-address test.
+
 ## QR code
 
 Download from `qr/commonwealth.png` or `qr/commonwealth.svg`. Black on white,
