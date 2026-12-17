@@ -33,6 +33,15 @@ class ReaderTests(unittest.TestCase):
             self.assertEqual(hashlib.sha256((ROOT/row['asset']).read_bytes()).hexdigest(), row['sha256'])
             self.assertEqual(img['src'], row['asset']+'?v='+row['sha256'][:12])
             self.assertEqual((img['width'],img['height']), (str(row['width']),str(row['height'])))
+    def test_illustrator_invitation(self):
+        links = [a for t,a in self.elements if t == 'a' and a.get('class') == 'portfolio-link']
+        self.assertEqual(len(links), 1)
+        self.assertEqual(links[0]['href'], 'mailto:jeromebell@gmail.com?subject=Commonwealth%20%E2%80%94%20Illustrator%20inquiry')
+        self.assertLess(self.text.index('</main>'), self.text.index('id="illustrator"'))
+        self.assertLess(self.text.index('id="illustrator"'), self.text.index('id="stay-connected"'))
+        self.assertIn('Looking for an illustrator', self.text)
+        self.assertNotIn('onclick', self.text)
+        self.assertNotIn('Local design draft', self.text)
     def test_signup(self):
         forms=[a for t,a in self.elements if t=='form']
         self.assertEqual(len(forms),1)
