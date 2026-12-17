@@ -36,7 +36,7 @@ class ReaderTests(unittest.TestCase):
     def test_illustrator_invitation(self):
         links = [a for t,a in self.elements if t == 'a' and a.get('class') == 'portfolio-link']
         self.assertEqual(len(links), 1)
-        self.assertEqual(links[0]['href'], 'mailto:jeromebell@gmail.com?subject=Commonwealth%20Illustrator%20inquiry')
+        self.assertEqual(links[0]['href'], 'mailto:jeromebell@gmail.com?subject=Commonwealth%20-%20Illustrator%20inquiry')
         self.assertLess(self.text.index('</main>'), self.text.index('id="illustrator"'))
         self.assertLess(self.text.index('id="illustrator"'), self.text.index('id="stay-connected"'))
         self.assertIn('Looking for an illustrator', self.text)
