@@ -4,6 +4,9 @@ body { margin: 0; background: #141414; color: #eeeae3; font-family: system-ui, -
 header { text-align: center; padding: 36px 16px 28px; }
 h1 { margin: 0; font-size: clamp(1.65rem, 5.5vw, 2.8rem); font-weight: 750; letter-spacing: .09em; }
 .subtitle { color: #bcb8b1; font-size: .95rem; margin: 9px 0 22px; }
+.referral { margin: 0 0 18px; font-size: .875rem; line-height: 1.6; color: #bcb8b1; }
+.referral a { display:inline-block; padding: 2px 0; color:#e4c78d; text-decoration:none; }
+.referral a:hover {text-decoration:underline;}
 a { color: #eeeae3; text-underline-offset: 4px; }
 a:hover { color: white; }
 a:focus-visible { outline: 2px solid #e4c78d; outline-offset: 6px; }

@@ -33,6 +33,12 @@ class ReaderTests(unittest.TestCase):
             self.assertEqual(hashlib.sha256((ROOT/row['asset']).read_bytes()).hexdigest(), row['sha256'])
             self.assertEqual(img['src'], row['asset']+'?v='+row['sha256'][:12])
             self.assertEqual((img['width'],img['height']), (str(row['width']),str(row['height'])))
+    def test_illustrator_referral_before_reading(self):
+        header = self.text.split('</header>')[0]
+        self.assertIn('Know an illustrator? We’re looking for one.', header)
+        link = '<a href="#illustrator">More information below ↓</a>'
+        self.assertIn(link, header)
+        self.assertLess(header.index(link), header.index('class="begin"'))
     def test_illustrator_invitation(self):
         links = [a for t,a in self.elements if t == 'a' and a.get('class') == 'portfolio-link']
         self.assertEqual(len(links), 1)

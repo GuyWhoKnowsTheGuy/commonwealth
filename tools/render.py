@@ -32,6 +32,8 @@ text = '''<!doctype html>
   <header>
     <h1>COMMONWEALTH</h1>
     <p class="subtitle">Issue #1 — Early Preview</p>
+    <p class="referral">Know an illustrator? We’re looking for one.<br>
+      <a href="#illustrator">More information below ↓</a></p>
     <a class="begin" href="#page-01">Begin reading <span aria-hidden="true">↓</span></a>
   </header>
   <main aria-label="Commonwealth comic reader">
